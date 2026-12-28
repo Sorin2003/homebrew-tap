@@ -2,8 +2,7 @@ cask "notchisland" do
   version "1.0.4"
   sha256 "0634366d1f6141a23b4d7b86e0d1a66338387052e688f52de46fcdfd99873c67"
 
-  url "https://github.com/Sorin2003/NotchIsland/releases/download/v#{version}/NotchIsland-#{version}.dmg",
-      verified: "github.com/Sorin2003/NotchIsland/"
+  url "https://github.com/Sorin2003/NotchIsland/releases/download/v#{version}/NotchIsland-#{version}.dmg"
   name "NotchIsland"
   desc "Media player in the MacBook notch"
   homepage "https://eightyit.ro/notchisland/"
