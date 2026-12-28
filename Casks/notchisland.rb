@@ -1,6 +1,6 @@
 cask "notchisland" do
-  version "1.0.4"
-  sha256 "0634366d1f6141a23b4d7b86e0d1a66338387052e688f52de46fcdfd99873c67"
+  version "1.1.0"
+  sha256 "5a4fab887e3f81c413de37265f3382e4e17a1b4308373fc61ec27ad1e5fa8b93"
 
   url "https://github.com/Sorin2003/NotchIsland/releases/download/v#{version}/NotchIsland-#{version}.dmg"
   name "NotchIsland"
@@ -23,6 +23,7 @@ cask "notchisland" do
   zap trash: [
     "~/Library/Caches/com.sorin.NotchIsland",
     "~/Library/HTTPStorages/com.sorin.NotchIsland",
+    "~/Library/Preferences/com.sorin.NotchIsland.plist",
   ]
 
   caveats <<~EOS
